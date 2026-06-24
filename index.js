@@ -17,5 +17,5 @@ app.get("/", (req, res) => {
 app.use("/api/users", userRoutes);
 
 app.listen(port, () => {
-    console.log(`Server chạy tại http://localhost:${port}`);
+    console.log(`Server is running on port ${port}`);
 });
